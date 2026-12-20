@@ -103769,22 +103769,18 @@
    "name": "Maximilian Marterer",
    "country": "GER",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "1",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "1",
+    "6"
    ]
   ],
   "live": true
@@ -104586,7 +104582,7 @@
    "name": "Lorenzo Carboni",
    "country": "ITA",
    "seed": "7",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -104598,19 +104594,15 @@
     "alumni-washington-cesar-bouchelaghem"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -105822,7 +105814,7 @@
    "name": "Isaac Becroft",
    "country": "NZL",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-oklahoma-state-isaac-becroft"
    ]
@@ -105836,19 +105828,15 @@
     "alumni-lsu-chen-dong"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "0"
    ]
   ],
   "live": false

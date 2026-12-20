@@ -8911,12 +8911,6 @@
  },
  {
   "tournament": "m-itf-ina-2026-005",
-  "player": "alumni-lsu-chen-dong",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-005",
   "player": "alumni-texas-a-m-university-stefan-storch",
   "section": "Qualifying",
   "match": "full name"
@@ -8936,12 +8930,6 @@
  {
   "tournament": "m-itf-tun-2026-054",
   "player": "alumni-mississippi-state-arvid-nordquist",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-054",
-  "player": "alumni-baylor-university-ryan-dickerson",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -8984,12 +8972,6 @@
  {
   "tournament": "m-itf-tun-2026-055",
   "player": "alumni-mississippi-state-arvid-nordquist",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-baylor-university-ryan-dickerson",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -9073,6 +9055,12 @@
  },
  {
   "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
   "player": "texas-a-m-university-kriish-tyagi",
   "section": "Qualifying",
   "match": "full name"
@@ -9086,18 +9074,6 @@
  {
   "tournament": "m-itf-ina-2026-006",
   "player": "alumni-nebraska-calvin-mueller",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-lsu-chen-dong",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -9121,7 +9097,7 @@
  },
  {
   "tournament": "m-itf-mar-2026-007",
-  "player": "university-of-florida-sebastian-gima",
+  "player": "alumni-ucf-yassine-dlimi",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -9134,12 +9110,6 @@
  {
   "tournament": "m-itf-mar-2026-007",
   "player": "louisville-hamza-el-amine",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-ucf-yassine-dlimi",
   "section": "Qualifying",
   "match": "full name"
  },
