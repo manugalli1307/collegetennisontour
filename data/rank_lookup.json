@@ -2770,7 +2770,7 @@
   "rank": null,
   "country": "USA",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-smu-trevor-svajda": {
   "found": true,
@@ -6083,7 +6083,7 @@
   "rank": 2246,
   "country": "Australia",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-pepperdine-petr-iamachkine": {
   "found": true,
@@ -6091,7 +6091,7 @@
   "rank": 2277,
   "country": "Peru",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-california-tiago-silva": {
   "found": true,
@@ -6099,7 +6099,7 @@
   "rank": 2303,
   "country": "Portugal",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-washburn-tim-hammes": {
   "found": true,
@@ -6107,7 +6107,7 @@
   "rank": 2277,
   "country": "Germany",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-etsu-milledge-cossu": {
   "found": true,
@@ -6115,7 +6115,7 @@
   "rank": 1723,
   "country": "USA",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-lander-nick-beamish": {
   "found": true,
@@ -6123,7 +6123,7 @@
   "rank": 2327,
   "country": "New Zealand",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-auburn-william-nolan": {
   "found": true,
@@ -6131,7 +6131,7 @@
   "rank": 2339,
   "country": "Great Britain",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-miami-fl-oren-vasser": {
   "found": true,
@@ -6139,7 +6139,7 @@
   "rank": 2333,
   "country": "USA",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "smu-trevor-svajda": {
   "found": true,
@@ -7218,7 +7218,7 @@
   "rank": 472,
   "country": "France",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "alumni-wake-forest-mees-rottgering": {
   "found": true,
@@ -7226,7 +7226,7 @@
   "rank": 257,
   "country": "Netherlands",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  },
  "usc-jakub-filip": {
   "found": true,
@@ -7306,6 +7306,6 @@
   "rank": 213,
   "country": "Great Britain",
   "asof": "2026-12-15",
-  "best_tries": 1
+  "best_tries": 2
  }
 }

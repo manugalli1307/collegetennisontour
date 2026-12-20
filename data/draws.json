@@ -238424,24 +238424,20 @@
     "name": "Jeremy Gschwendtner",
     "country": "GBR",
     "seed": "5",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-alabama-jeremy-gschwendtner"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -238456,6 +238452,39 @@
     "seed": "",
     "winner": false,
     "roster": []
+   },
+   "p2": {
+    "name": "Bastian Malla",
+    "country": "CHI",
+    "seed": "2",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "3",
+     "6"
+    ],
+    [
+     "5",
+     "7"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-chi-2026-008",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Jeremy Gschwendtner",
+    "country": "GBR",
+    "seed": "5",
+    "winner": false,
+    "roster": [
+     "alumni-alabama-jeremy-gschwendtner"
+    ]
    },
    "p2": {
     "name": "Bastian Malla",
@@ -240436,7 +240465,7 @@
     "name": "Noah Lopez",
     "country": "SUI",
     "seed": "6",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -240446,19 +240475,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "1"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -240471,13 +240496,48 @@
     "name": "Vito Antonio Darderi",
     "country": "ITA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
     "name": "Juan Ignacio Gallego",
     "country": "ARG",
     "seed": "7",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "7",
+     "6(7)"
+    ],
+    [
+     "5",
+     "7"
+    ],
+    [
+     "7",
+     "6(1)"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-per-2026-003",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Noah Lopez",
+    "country": "SUI",
+    "seed": "6",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Vito Antonio Darderi",
+    "country": "ITA",
+    "seed": "",
     "winner": false,
     "roster": []
    },
@@ -242466,22 +242526,18 @@
     "name": "Ivan Gakhov",
     "country": "",
     "seed": "4",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "5",
+     "7"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "4",
+     "6"
     ]
    ],
    "live": false
@@ -242498,6 +242554,41 @@
     "roster": [
      "alumni-duke-garrett-johns"
     ]
+   },
+   "p2": {
+    "name": "Alexander Weis",
+    "country": "ITA",
+    "seed": "5",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "0",
+     "6"
+    ],
+    [
+     "7",
+     "6(4)"
+    ],
+    [
+     "1",
+     "6"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-dom-2026-003",
+   "draw": "Main Draw",
+   "round": "Final",
+   "p1": {
+    "name": "Ivan Gakhov",
+    "country": "",
+    "seed": "4",
+    "winner": false,
+    "roster": []
    },
    "p2": {
     "name": "Alexander Weis",

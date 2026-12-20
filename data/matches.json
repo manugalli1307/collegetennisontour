@@ -103013,10 +103013,43 @@
    "name": "Jeremy Gschwendtner",
    "country": "GBR",
    "seed": "5",
+   "winner": true,
+   "roster": [
+    "alumni-alabama-jeremy-gschwendtner"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "4",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-chi-2026-008",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Jeremy Gschwendtner",
+   "country": "GBR",
+   "seed": "5",
    "winner": false,
    "roster": [
     "alumni-alabama-jeremy-gschwendtner"
    ]
+  },
+  "p2": {
+   "name": "Bastian Malla",
+   "country": "CHI",
+   "seed": "2",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -105044,22 +105077,22 @@
    "name": "Alexander Weis",
    "country": "ITA",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "0",
+    "6"
    ],
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ],
    [
-    "",
-    ""
+    "1",
+    "6"
    ]
   ],
   "live": false
