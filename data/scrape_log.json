@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T16:18:45+00:00",
+ "updated": "2026-12-22T21:05:31+00:00",
  "atp": [
   {
    "step": "calendar 2026",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
+   "page": "title='Six Kings Slam 2026, Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Six Kings Slam 2026 Final, Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0'"
   },
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
+   "page": "title='Six Kings Slam 2026, Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Six Kings Slam 2026 Final, Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0'"
   },
   {
    "step": "challenger levels",
@@ -22,13 +22,43 @@
  ],
  "ranks": [
   {
+   "step": "rank search",
+   "player": "Stiles Brockett",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
+   "step": "rank search",
+   "player": "Dylan Dietrich",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
+   "step": "rank search",
+   "player": "Roy Horovitz",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
+   "step": "rank search",
+   "player": "Jack Kennedy",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
+   "step": "rank search",
+   "player": "Jangjun Kim",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
+   "step": "rank search",
+   "player": "Luca Preda",
+   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+  },
+  {
    "step": "rank lookup",
    "searched": 0,
    "matched": 0
   },
   {
    "step": "career high",
-   "tried": 12,
+   "tried": 0,
    "read": 0
   }
  ]

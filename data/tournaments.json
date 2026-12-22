@@ -2161,7 +2161,7 @@
   "country": "TUR",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m15-antalya/tur/2026/m-itf-tur-2026-033/"
  },
  {
@@ -2172,7 +2172,7 @@
   "country": "TUN",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-052/"
  },
  {
@@ -2183,7 +2183,7 @@
   "country": "CHI",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m15-santiago/chi/2026/m-itf-chi-2026-008/"
  },
  {
@@ -2194,7 +2194,7 @@
   "country": "SGP",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m15-singapore/sgp/2026/m-itf-sgp-2026-006/"
  },
  {
@@ -2205,7 +2205,7 @@
   "country": "PER",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m25-lima/per/2026/m-itf-per-2026-003/"
  },
  {
@@ -2216,7 +2216,7 @@
   "country": "TUN",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m25-monastir/tun/2026/m-itf-tun-2026-053/"
  },
  {
@@ -2227,7 +2227,7 @@
   "country": "DOM",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m25-punta-cana/dom/2026/m-itf-dom-2026-003/"
  },
  {
@@ -2238,7 +2238,7 @@
   "country": "NZL",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "status": "current",
+  "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m25-tauranga/nzl/2026/m-itf-nzl-2026-003/"
  },
  {
@@ -2249,7 +2249,7 @@
   "country": "TUR",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "status": "upcoming",
+  "status": "current",
   "url": "https://www.itftennis.com/en/tournament/m15-antalya/tur/2026/m-itf-tur-2026-034/"
  },
  {
@@ -2260,7 +2260,7 @@
   "country": "INA",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "status": "upcoming",
+  "status": "current",
   "url": "https://www.itftennis.com/en/tournament/m15-bali/ina/2026/m-itf-ina-2026-005/"
  },
  {
@@ -2271,7 +2271,7 @@
   "country": "TUN",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "status": "upcoming",
+  "status": "current",
   "url": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-054/"
  },
  {
