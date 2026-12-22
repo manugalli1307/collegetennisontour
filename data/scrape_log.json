@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:05:31+00:00",
+ "updated": "2026-12-22T21:28:54+00:00",
  "atp": [
   {
    "step": "calendar 2026",
@@ -22,44 +22,13 @@
  ],
  "ranks": [
   {
-   "step": "rank search",
-   "player": "Stiles Brockett",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
+   "step": "atp rankings page",
+   "error": "Page.wait_for_selector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n"
   },
   {
-   "step": "rank search",
-   "player": "Dylan Dietrich",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
-  },
-  {
-   "step": "rank search",
-   "player": "Roy Horovitz",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
-  },
-  {
-   "step": "rank search",
-   "player": "Jack Kennedy",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
-  },
-  {
-   "step": "rank search",
-   "player": "Jangjun Kim",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
-  },
-  {
-   "step": "rank search",
-   "player": "Luca Preda",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.result\")\n"
-  },
-  {
-   "step": "rank lookup",
-   "searched": 0,
-   "matched": 0
-  },
-  {
-   "step": "career high",
-   "tried": 0,
-   "read": 0
+   "step": "atp rankings",
+   "players": 0,
+   "kept_old": true
   }
  ]
 }
