@@ -27,6 +27,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 import rankings_data
+import atp_rank
 import te_data
 import itf_scraper as itf
 import tennis_tracker as tt
@@ -475,7 +476,7 @@ def main():
         print("\n" + "=" * 50 + "\nATP rankings for roster players\n" + "=" * 50)
         rank_cache = load_json("rank_lookup.json", {})
         try:
-            rankings_data.lookup(page, players, rank_cache, te_data.RANKS)
+            atp_rank.lookup(page, players, rank_cache, te_data.RANKS)
         except Exception as e:
             print(f"[!] ranking lookup failed: {e}")
         finally:
@@ -563,7 +564,7 @@ def main():
                     m["round"] = r
 
     tlist = sorted(tournaments.values(), key=lambda r: (r["start"], r["name"]))
-    save_json("scrape_log.json", {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "atp": te_data.LOG, "ranks": rankings_data.LOG})
+    save_json("scrape_log.json", {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "atp": te_data.LOG, "ranks": rankings_data.LOG + atp_rank.LOG})
     save_json("players.json", players)
     save_json("tournaments.json", tlist)
     save_json("entries.json", entries)
