@@ -9577,18 +9577,6 @@
  },
  {
   "tournament": "m-itf-tun-2026-055",
-  "player": "texas-a-m-university-tiago-pires",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "clemson-tiago-pires",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
   "player": "lipscomb-giovanni-ciocca",
   "section": "Qualifying",
   "match": "full name"
@@ -9644,12 +9632,6 @@
  {
   "tournament": "m-itf-ina-2026-006",
   "player": "alumni-nebraska-calvin-mueller",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-texas-a-m-university-stefan-storch",
   "section": "Qualifying",
   "match": "full name"
  },

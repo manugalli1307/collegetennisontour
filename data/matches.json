@@ -105845,7 +105845,7 @@
    "name": "Aleksa Ciric",
    "country": "SRB",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-georgia-gwinnett-aleksa-ciric"
    ]
@@ -105857,19 +105857,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "1"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "2"
    ]
   ],
   "live": true
@@ -105959,6 +105955,142 @@
    "name": "Arda Azkara",
    "country": "TUR",
    "seed": "6",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-georgia-arda-azkara"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "4",
+    "6"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tur-2026-034",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Ali Yazdani",
+   "country": "IRI",
+   "seed": "7",
+   "winner": true,
+   "roster": []
+  },
+  "p2": {
+   "name": "Nikola Jovic",
+   "country": "SRB",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "purdue-nikola-jovic"
+   ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tur-2026-034",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Matteo Caravelli",
+   "country": "ITA",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Roman Sancilio",
+   "country": "USA",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "university-of-florida-roman-sancilio"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "2",
+    "6"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tur-2026-034",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Filip Cristian Jianu",
+   "country": "ROU",
+   "seed": "1",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Aleksa Ciric",
+   "country": "SRB",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-georgia-gwinnett-aleksa-ciric"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tur-2026-034",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Arda Azkara",
+   "country": "TUR",
+   "seed": "6",
    "winner": false,
    "roster": [
     "alumni-university-of-georgia-arda-azkara"
@@ -105984,48 +106116,11 @@
  {
   "tournament": "m-itf-tur-2026-034",
   "draw": "Main Draw",
-  "round": "1st Round",
+  "round": "2nd Round",
   "p1": {
    "name": "Ali Yazdani",
    "country": "IRI",
    "seed": "7",
-   "winner": false,
-   "roster": []
-  },
-  "p2": {
-   "name": "Nikola Jovic",
-   "country": "SRB",
-   "seed": "",
-   "winner": false,
-   "roster": [
-    "purdue-nikola-jovic"
-   ]
-  },
-  "winner": 0,
-  "sets": [
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ]
-  ],
-  "live": true
- },
- {
-  "tournament": "m-itf-tur-2026-034",
-  "draw": "Main Draw",
-  "round": "1st Round",
-  "p1": {
-   "name": "Matteo Caravelli",
-   "country": "ITA",
-   "seed": "",
    "winner": false,
    "roster": []
   },
@@ -106105,22 +106200,18 @@
    "name": "M Rifqi Fitriadi",
    "country": "INA",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "5",
+    "7"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "3",
+    "6"
    ]
   ],
   "live": true
@@ -106142,22 +106233,22 @@
    "name": "Aaron Funk",
    "country": "GER",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "3",
+    "6"
    ]
   ],
   "live": true
@@ -106179,22 +106270,18 @@
    "name": "Thijs Boogaard",
    "country": "NED",
    "seed": "5",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "1",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "2",
+    "6"
    ]
   ],
   "live": true
@@ -106207,7 +106294,7 @@
    "name": "Arthur Weber",
    "country": "FRA",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-saint-marys-california-arthur-weber"
    ]
@@ -106219,19 +106306,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "6(3)"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": true
@@ -106253,22 +106336,18 @@
    "name": "Oleg Prihodko",
    "country": "MKD",
    "seed": "4",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "5",
+    "7"
    ]
   ],
   "live": true
@@ -106281,7 +106360,7 @@
    "name": "Yu Tanaka",
    "country": "JPN",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -106292,6 +106371,43 @@
    "roster": [
     "alumni-university-of-texas-at-austin-pierre-yves-bailly"
    ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "1",
+    "6"
+   ],
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-ina-2026-005",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Kriish Tyagi",
+   "country": "IND",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "texas-a-m-university-kriish-tyagi"
+   ]
+  },
+  "p2": {
+   "name": "M Rifqi Fitriadi",
+   "country": "INA",
+   "seed": "6",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [
@@ -106315,16 +106431,16 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "Kriish Tyagi",
-   "country": "IND",
-   "seed": "",
+   "name": "Arthur Weber",
+   "country": "FRA",
+   "seed": "8",
    "winner": false,
    "roster": [
-    "texas-a-m-university-kriish-tyagi"
+    "alumni-saint-marys-california-arthur-weber"
    ]
   },
   "p2": {
-   "name": "",
+   "name": "Egor Agafonov",
    "country": "",
    "seed": "",
    "winner": false,
@@ -106481,16 +106597,8 @@
   "winner": 0,
   "sets": [
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "1",
+    "2"
    ]
   ],
   "live": true
@@ -106518,16 +106626,8 @@
   "winner": 0,
   "sets": [
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "1"
    ]
   ],
   "live": true
@@ -106540,6 +106640,72 @@
    "name": "Arin Pallegar",
    "country": "USA",
    "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Remy Dugardin",
+   "country": "FRA",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-duke-remy-dugardin"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "3",
+    "6"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "1st Round",
+  "p1": {
+   "name": "Roan Jones",
+   "country": "GBR",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-north-carolina-roan-jones"
+   ]
+  },
+  "p2": {
+   "name": "Nicolas Robert",
+   "country": "FRA",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "7",
+    "6(4)"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Amir Omarkhanov",
+   "country": "KAZ",
+   "seed": "6",
    "winner": false,
    "roster": []
   },
@@ -106572,7 +106738,7 @@
  {
   "tournament": "m-itf-tun-2026-054",
   "draw": "Main Draw",
-  "round": "1st Round",
+  "round": "2nd Round",
   "p1": {
    "name": "Roan Jones",
    "country": "GBR",
@@ -106583,8 +106749,8 @@
    ]
   },
   "p2": {
-   "name": "Nicolas Robert",
-   "country": "FRA",
+   "name": "Sydney Zick",
+   "country": "GER",
    "seed": "",
    "winner": false,
    "roster": []

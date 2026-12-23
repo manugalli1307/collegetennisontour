@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:26:55+00:00",
+ "updated": "2026-12-23T15:37:28+00:00",
  "atp": [
   {
    "step": "calendar 2026",
@@ -23,11 +23,25 @@
  "ranks": [
   {
    "step": "atp rankings page",
-   "error": "Page.wait_for_selector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n"
+   "range": "1-500",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n",
+   "page": "title='Just a moment...' body='www.atptour.com Performing security verification  This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.  Ray ID: '"
+  },
+  {
+   "step": "atp rankings page",
+   "range": "501-1000",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n",
+   "page": "title='Attention Required! | Cloudflare' body='Sorry, you have been blocked You are unable to access atptour.com Why have I been blocked?  This website is using a security service to protect itself from online attacks. The action you just performe'"
+  },
+  {
+   "step": "atp rankings page",
+   "range": "501-1000",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n",
+   "page": "title='Attention Required! | Cloudflare' body='Sorry, you have been blocked You are unable to access atptour.com Why have I been blocked?  This website is using a security service to protect itself from online attacks. The action you just performe'"
   },
   {
    "step": "atp rankings",
-   "players": 0,
+   "players": 500,
    "kept_old": true
   }
  ]
