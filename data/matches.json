@@ -105911,7 +105911,7 @@
    "name": "Alexander Gschiel",
    "country": "AUT",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -105923,19 +105923,19 @@
     "alumni-michigan-state-vuk-radjenovic"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "5",
+    "7"
    ],
    [
-    "",
-    ""
+    "6",
+    "2"
    ],
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ]
   ],
   "live": true
@@ -106081,8 +106081,8 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "",
-   "country": "",
+   "name": "Alexander Gschiel",
+   "country": "AUT",
    "seed": "",
    "winner": false,
    "roster": []
