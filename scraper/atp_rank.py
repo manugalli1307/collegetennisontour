@@ -2,7 +2,7 @@
 atp_rank.py -- current ATP singles ranking for every roster player, from atptour.com.
 
 Replaces the Tennis Explorer lookup (that site now redirects to Flashscore). One request
-reads the WHOLE ranking list (rankRange=0-5000, about 2,300 players), so there is no
+reads the WHOLE ranking list (read 500 ranks at a time, about 2,300 players), so there is no
 per-player search. A roster player is matched by name using the player's address
 (/en/players/alexander-zverev/z355/...), which holds the full name.
 
@@ -15,7 +15,7 @@ from datetime import date, timedelta
 import tennis_tracker as tt
 from rankings_data import toks, same_person
 
-URL = "https://www.atptour.com/en/rankings/singles?rankRange=0-5000"
+BASE_URL = "https://www.atptour.com/en/rankings/singles"
 LOG = []
 MIN_PLAYERS = 1500     # a shorter list means the page did not load fully: change nothing
 
@@ -66,17 +66,45 @@ def monday_of(d):
     return d - timedelta(days=d.weekday())
 
 
-def read_list(page):
-    """Every ranked player: [{slug, id, rank, flag}], or [] when the page did not load."""
+def _note(page):
     try:
-        page.goto(URL, timeout=90000, wait_until="domcontentloaded")
-        page.wait_for_selector("tr.lower-row", state="attached", timeout=45000)
-        page.wait_for_timeout(2000)
-        rows = page.evaluate(_ROWS_JS)
+        body = page.inner_text("body")[:200].replace("\n", " ")
+        return f"title={page.title()!r} body={body!r}"
     except Exception as e:
-        print(f"  [!] could not read the ATP rankings page: {str(e)[:150]}")
-        LOG.append({"step": "atp rankings page", "error": str(e)[:150]})
-        return []
+        return f"(could not read page: {str(e)[:60]})"
+
+
+CHUNK = 500
+LAST_RANK = 2500
+
+
+def read_list(page):
+    """Every ranked player: [{slug, id, rank, flag}], read 500 ranks at a time; [] when nothing loaded."""
+    rows, seen = [], set()
+    for lo in range(1, LAST_RANK + 1, CHUNK):
+        url = f"{BASE_URL}?rankRange={lo}-{lo + CHUNK - 1}"
+        got = None
+        for attempt in (1, 2):
+            try:
+                page.goto(url, timeout=60000, wait_until="domcontentloaded")
+                page.wait_for_selector("tr.lower-row", state="attached", timeout=30000)
+                page.wait_for_timeout(1000)
+                got = page.evaluate(_ROWS_JS)
+                break
+            except Exception as e:
+                print(f"  [!] ATP rankings {lo}-{lo + CHUNK - 1}, try {attempt}: {str(e)[:100]}")
+                LOG.append({"step": "atp rankings page", "range": f"{lo}-{lo + CHUNK - 1}", "error": str(e)[:100], "page": _note(page)})
+        if got is None:
+            if not rows:
+                return []          # the very first piece failed: the site is not answering, stop
+            break
+        for r in got:
+            if r["id"] not in seen:
+                seen.add(r["id"])
+                rows.append(r)
+        print(f"  ranks {lo}-{lo + CHUNK - 1}: {len(got)} players")
+        if len(got) < CHUNK // 2:
+            break
     print(f"ATP rankings page: {len(rows)} players.")
     return rows
 
