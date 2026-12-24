@@ -106047,7 +106047,7 @@
    "name": "Filip Cristian Jianu",
    "country": "ROU",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -106059,19 +106059,15 @@
     "alumni-georgia-gwinnett-aleksa-ciric"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "2"
    ]
   ],
   "live": true
@@ -106091,24 +106087,20 @@
    "name": "Arda Azkara",
    "country": "TUR",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-university-of-georgia-arda-azkara"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "2",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": true
@@ -106121,7 +106113,7 @@
    "name": "Ali Yazdani",
    "country": "IRI",
    "seed": "7",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -106131,6 +106123,39 @@
    "winner": false,
    "roster": [
     "university-of-florida-roman-sancilio"
+   ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "5"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tur-2026-034",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Dmitry Popko",
+   "country": "KAZ",
+   "seed": "3",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Arda Azkara",
+   "country": "TUR",
+   "seed": "6",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-georgia-arda-azkara"
    ]
   },
   "winner": 0,
@@ -106406,22 +106431,18 @@
    "name": "M Rifqi Fitriadi",
    "country": "INA",
    "seed": "6",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": true
@@ -106434,7 +106455,7 @@
    "name": "Arthur Weber",
    "country": "FRA",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-saint-marys-california-arthur-weber"
    ]
@@ -106443,6 +106464,39 @@
    "name": "Egor Agafonov",
    "country": "",
    "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(5)"
+   ],
+   [
+    "3",
+    "0"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-ina-2026-005",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Arthur Weber",
+   "country": "FRA",
+   "seed": "8",
+   "winner": false,
+   "roster": [
+    "alumni-saint-marys-california-arthur-weber"
+   ]
+  },
+  "p2": {
+   "name": "Oleg Prihodko",
+   "country": "MKD",
+   "seed": "4",
    "winner": false,
    "roster": []
   },
@@ -106471,7 +106525,7 @@
    "name": "Kris van Wyk",
    "country": "RSA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-weber-state-kris-van-wyk"
    ]
@@ -106483,19 +106537,15 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "0"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "4"
    ]
   ],
   "live": true
@@ -106515,24 +106565,20 @@
    "name": "Tomasz Berkieta",
    "country": "POL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "university-of-texas-at-austin-tomasz-berkieta"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "0",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "3",
+    "6"
    ]
   ],
   "live": true
@@ -106552,24 +106598,20 @@
    "name": "Volodymyr Iakubenko",
    "country": "UKR",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-usc-volodymyr-iakubenko"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "5",
+    "7"
    ]
   ],
   "live": true
@@ -106589,16 +106631,24 @@
    "name": "Yassine Smiej",
    "country": "MAR",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-loyola-marymount-yassine-smiej"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
+    "6",
+    "4"
+   ],
+   [
     "1",
-    "2"
+    "6"
+   ],
+   [
+    "2",
+    "6"
    ]
   ],
   "live": true
@@ -106618,16 +106668,24 @@
    "name": "Arvid Nordquist",
    "country": "SWE",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-mississippi-state-arvid-nordquist"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
+    "6",
+    "2"
+   ],
+   [
     "4",
-    "1"
+    "6"
+   ],
+   [
+    "6(7)",
+    "7"
    ]
   ],
   "live": true
@@ -106703,19 +106761,21 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "Amir Omarkhanov",
-   "country": "KAZ",
-   "seed": "6",
-   "winner": false,
-   "roster": []
-  },
-  "p2": {
-   "name": "Remy Dugardin",
-   "country": "FRA",
+   "name": "Kris van Wyk",
+   "country": "RSA",
    "seed": "",
    "winner": false,
    "roster": [
-    "alumni-duke-remy-dugardin"
+    "alumni-weber-state-kris-van-wyk"
+   ]
+  },
+  "p2": {
+   "name": "Tomasz Berkieta",
+   "country": "POL",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "university-of-texas-at-austin-tomasz-berkieta"
    ]
   },
   "winner": 0,
@@ -106740,10 +106800,154 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
+   "name": "Ammar Elamin",
+   "country": "IRL",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Volodymyr Iakubenko",
+   "country": "UKR",
+   "seed": "8",
+   "winner": false,
+   "roster": [
+    "alumni-usc-volodymyr-iakubenko"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Yassine Smiej",
+   "country": "MAR",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-loyola-marymount-yassine-smiej"
+   ]
+  },
+  "p2": {
+   "name": "Nazim Makhlouf",
+   "country": "ALG",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Mahmoud chetouane",
+   "country": "TUN",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Arvid Nordquist",
+   "country": "SWE",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-mississippi-state-arvid-nordquist"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Amir Omarkhanov",
+   "country": "KAZ",
+   "seed": "6",
+   "winner": true,
+   "roster": []
+  },
+  "p2": {
+   "name": "Remy Dugardin",
+   "country": "FRA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-duke-remy-dugardin"
+   ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "2"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
    "name": "Roan Jones",
    "country": "GBR",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-north-carolina-roan-jones"
    ]
@@ -106754,6 +106958,39 @@
    "seed": "",
    "winner": false,
    "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "2"
+   ],
+   [
+    "6",
+    "3"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Amir Omarkhanov",
+   "country": "KAZ",
+   "seed": "6",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Roan Jones",
+   "country": "GBR",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-north-carolina-roan-jones"
+   ]
   },
   "winner": 0,
   "sets": [
