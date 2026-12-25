@@ -106764,7 +106764,7 @@
    "name": "Kris van Wyk",
    "country": "RSA",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-weber-state-kris-van-wyk"
    ]
@@ -106778,19 +106778,19 @@
     "university-of-texas-at-austin-tomasz-berkieta"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "2"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": true
@@ -106803,7 +106803,7 @@
    "name": "Ammar Elamin",
    "country": "IRL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -106815,19 +106815,19 @@
     "alumni-usc-volodymyr-iakubenko"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6(1)",
+    "7"
    ],
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
+    "3",
+    "1"
    ]
   ],
   "live": true
@@ -106840,7 +106840,7 @@
    "name": "Yassine Smiej",
    "country": "MAR",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-loyola-marymount-yassine-smiej"
    ]
@@ -106852,19 +106852,19 @@
    "winner": false,
    "roster": []
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6(4)",
+    "7"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": true
@@ -106884,24 +106884,20 @@
    "name": "Arvid Nordquist",
    "country": "SWE",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-mississippi-state-arvid-nordquist"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6(5)",
+    "7"
    ]
   ],
   "live": true
@@ -106968,6 +106964,82 @@
    [
     "6",
     "3"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Kris van Wyk",
+   "country": "RSA",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-weber-state-kris-van-wyk"
+   ]
+  },
+  "p2": {
+   "name": "Ammar Elamin",
+   "country": "IRL",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "Quarter-finals",
+  "p1": {
+   "name": "Yassine Smiej",
+   "country": "MAR",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-loyola-marymount-yassine-smiej"
+   ]
+  },
+  "p2": {
+   "name": "Arvid Nordquist",
+   "country": "SWE",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-mississippi-state-arvid-nordquist"
+   ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
    ]
   ],
   "live": true
