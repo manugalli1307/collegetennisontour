@@ -9582,18 +9582,6 @@
   "match": "full name"
  },
  {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-uc-irvine-rahul-dhokia",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-wisconsin-michael-minasyan",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
   "tournament": "m-itf-ina-2026-006",
   "player": "alumni-nevada-moez-echargui",
   "section": "Main Draw Direct Acceptance",
@@ -9662,7 +9650,7 @@
  {
   "tournament": "m-itf-mar-2026-007",
   "player": "alumni-kentucky-taha-baadi",
-  "section": "Qualifying",
+  "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
  {

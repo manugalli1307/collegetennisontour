@@ -106146,7 +106146,7 @@
    "name": "Dmitry Popko",
    "country": "KAZ",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -106158,19 +106158,15 @@
     "alumni-university-of-georgia-arda-azkara"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "2"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "2"
    ]
   ],
   "live": true
@@ -106488,7 +106484,7 @@
    "name": "Arthur Weber",
    "country": "FRA",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-saint-marys-california-arthur-weber"
    ]
@@ -106497,6 +106493,43 @@
    "name": "Oleg Prihodko",
    "country": "MKD",
    "seed": "4",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "6",
+    "3"
+   ],
+   [
+    "2",
+    "1"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-ina-2026-005",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Arthur Weber",
+   "country": "FRA",
+   "seed": "8",
+   "winner": false,
+   "roster": [
+    "alumni-saint-marys-california-arthur-weber"
+   ]
+  },
+  "p2": {
+   "name": "Robert Strombachs",
+   "country": "LAT",
+   "seed": "2",
    "winner": false,
    "roster": []
   },
@@ -106985,22 +107018,22 @@
    "name": "Ammar Elamin",
    "country": "IRL",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "3"
    ],
    [
-    "",
-    ""
+    "2",
+    "6"
    ]
   ],
   "live": true
@@ -107022,24 +107055,20 @@
    "name": "Arvid Nordquist",
    "country": "SWE",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-mississippi-state-arvid-nordquist"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "1",
+    "6"
    ]
   ],
   "live": true
@@ -107054,6 +107083,41 @@
    "seed": "6",
    "winner": false,
    "roster": []
+  },
+  "p2": {
+   "name": "Roan Jones",
+   "country": "GBR",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-north-carolina-roan-jones"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "2",
+    "6"
+   ],
+   [
+    "2",
+    "6"
+   ]
+  ],
+  "live": true
+ },
+ {
+  "tournament": "m-itf-tun-2026-054",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Arvid Nordquist",
+   "country": "SWE",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-mississippi-state-arvid-nordquist"
+   ]
   },
   "p2": {
    "name": "Roan Jones",
