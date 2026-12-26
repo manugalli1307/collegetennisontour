@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:46:45+00:00",
+ "updated": "2026-12-26T01:14:17+00:00",
  "atp": [
   {
    "step": "calendar 2026",
@@ -21,6 +21,12 @@
   }
  ],
  "ranks": [
+  {
+   "step": "atp rankings page",
+   "range": "1-500",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"tr.lower-row\")\n",
+   "page": "title='Just a moment...' body='www.atptour.com Performing security verification  This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.  Ray ID: '"
+  },
   {
    "step": "atp rankings page",
    "range": "501-1000",
