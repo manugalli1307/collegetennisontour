@@ -246624,10 +246624,10 @@
     "name": "Pyotr Nesterov",
     "country": "BUL",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
      "2",
@@ -246635,7 +246635,7 @@
     ],
     [
      "5",
-     "6"
+     "7"
     ]
    ],
    "live": true
@@ -246676,8 +246676,8 @@
    "draw": "Main Draw",
    "round": "Final",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Pyotr Nesterov",
+    "country": "BUL",
     "seed": "",
     "winner": false,
     "roster": []
