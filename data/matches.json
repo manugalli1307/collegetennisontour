@@ -107152,24 +107152,20 @@
    "name": "Roan Jones",
    "country": "GBR",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-north-carolina-roan-jones"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "0",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "5",
+    "7"
    ]
   ],
   "live": true
