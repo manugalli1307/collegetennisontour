@@ -1,10 +1,10 @@
 """
-atp_rank.py -- current ATP singles ranking for every roster player, from atptour.com.
+atp_rank.py -- current ATP singles ranking for every roster player, from Flashscore.
 
-Replaces the Tennis Explorer lookup (that site now redirects to Flashscore). One request
-reads the WHOLE ranking list (read 500 ranks at a time, about 2,300 players), so there is no
-per-player search. A roster player is matched by name using the player's address
-(/en/players/alexander-zverev/z355/...), which holds the full name.
+Replaces the Tennis Explorer lookup (that site now redirects to Flashscore; atptour.com blocks
+GitHub's servers). One page load plus one click on "Show more" reads the WHOLE ranking list
+(about 2,300 players), so there is no per-player search. Names there are 'Surname Given', so a
+roster player is matched on the set of name words, not their order.
 
 Same interface as rankings_data.lookup, and the same cache format (data/rank_lookup.json).
 Career highs from the old cache are kept and raised to the current rank when it is better.
@@ -15,51 +15,21 @@ from datetime import date, timedelta
 import tennis_tracker as tt
 from rankings_data import toks, same_person
 
-BASE_URL = "https://www.atptour.com/en/rankings/singles"
+URL = "https://www.flashscore.com/tennis/rankings/atp/"
 LOG = []
 MIN_PLAYERS = 1500     # a shorter list means the page did not load fully: change nothing
 
-_ROWS_JS = """() => {
-  const seen = new Set(), out = [];
-  document.querySelectorAll('tr.lower-row').forEach(tr => {
-    const a = tr.querySelector('td.player a[href*="/players/"]');
-    const rk = tr.querySelector('td.rank');
-    if (!a || !rk) return;
-    const m = /\\/players\\/([^\\/]+)\\/([^\\/]+)\\//.exec(a.getAttribute('href') || '');
-    const r = /\\d+/.exec(rk.textContent || '');
-    if (!m || !r || seen.has(m[2])) return;
-    seen.add(m[2]);
-    const fl = tr.querySelector('svg use');
-    const fc = /#flag-([a-z]+)/.exec(fl ? (fl.getAttribute('href') || '') : '');
-    out.push({slug: m[1], id: m[2], rank: parseInt(r[0], 10), flag: fc ? fc[1] : ''});
-  });
-  return out;
-}"""
+_ROWS_JS = """() => Array.from(document.querySelectorAll('.rankingTable__row')).map(r => {
+  const rk = (r.querySelector('.rankingTable__cell--rank') || {}).textContent || '';
+  const a = r.querySelector('a.rankingTable__href');
+  const nat = (r.querySelector('.rankingTable__nationality') || {}).textContent || '';
+  const m = a ? /\\/player\\/([^\\/]+)\\/([^\\/]+)\\//.exec(a.getAttribute('href') || '') : null;
+  const n = /\\d+/.exec(rk);
+  return (m && n) ? {name: a.textContent.trim(), slug: m[1], id: m[2], rank: parseInt(n[0], 10), country: nat.trim()} : null;
+}).filter(x => x)"""
 
-# ATP flag code -> country name as written elsewhere on the site. Unknown codes give "" and the site
-# falls back to its other country sources (draw sheets, hometown).
-COUNTRY = {
-    "usa": "United States", "gbr": "Great Britain", "fra": "France", "ger": "Germany", "esp": "Spain",
-    "ita": "Italy", "aus": "Australia", "can": "Canada", "arg": "Argentina", "bra": "Brazil",
-    "chi": "Chile", "col": "Colombia", "mex": "Mexico", "per": "Peru", "ecu": "Ecuador", "uru": "Uruguay",
-    "ven": "Venezuela", "bol": "Bolivia", "par": "Paraguay", "dom": "Dominican Republic",
-    "jpn": "Japan", "chn": "China", "kor": "South Korea", "tpe": "Taiwan", "ind": "India", "tha": "Thailand",
-    "ind": "India", "pak": "Pakistan", "uzb": "Uzbekistan", "kaz": "Kazakhstan", "isr": "Israel",
-    "tur": "Turkey", "egy": "Egypt", "tun": "Tunisia", "mar": "Morocco", "rsa": "South Africa",
-    "zim": "Zimbabwe", "nzl": "New Zealand", "irl": "Ireland", "ned": "Netherlands", "bel": "Belgium",
-    "sui": "Switzerland", "aut": "Austria", "swe": "Sweden", "nor": "Norway", "den": "Denmark",
-    "fin": "Finland", "pol": "Poland", "cze": "Czech Republic", "svk": "Slovakia", "hun": "Hungary",
-    "rou": "Romania", "bul": "Bulgaria", "gre": "Greece", "cyp": "Cyprus", "cro": "Croatia",
-    "srb": "Serbia", "slo": "Slovenia", "bih": "Bosnia and Herzegovina", "mne": "Montenegro",
-    "mkd": "North Macedonia", "alb": "Albania", "ukr": "Ukraine", "blr": "Belarus", "lat": "Latvia",
-    "ltu": "Lithuania", "est": "Estonia", "geo": "Georgia", "arm": "Armenia", "por": "Portugal",
-    "lux": "Luxembourg", "isl": "Iceland", "mon": "Monaco", "bar": "Barbados", "bah": "Bahamas",
-    "jam": "Jamaica", "tto": "Trinidad and Tobago", "crc": "Costa Rica", "gua": "Guatemala",
-    "ger": "Germany", "hkg": "Hong Kong", "sgp": "Singapore", "phi": "Philippines", "idn": "Indonesia",
-    "mas": "Malaysia", "vie": "Vietnam", "lbn": "Lebanon", "jor": "Jordan", "uae": "United Arab Emirates",
-    "qat": "Qatar", "ksa": "Saudi Arabia", "alg": "Algeria", "ken": "Kenya", "nga": "Nigeria",
-    "gha": "Ghana", "rus": "Russia", "mda": "Moldova", "mlt": "Malta", "kos": "Kosovo",
-}
+# Flashscore writes a few country names differently from the rest of the site; "World" means no country.
+FIX_COUNTRY = {"USA": "United States", "World": "", "Korea": "South Korea", "Czechia": "Czech Republic"}
 
 
 def monday_of(d):
@@ -74,83 +44,66 @@ def _note(page):
         return f"(could not read page: {str(e)[:60]})"
 
 
-CHUNK = 500
-LAST_RANK = 2500
-
-
 def read_list(page):
-    """Every ranked player: [{slug, id, rank, flag}], read 500 ranks at a time; [] when nothing loaded."""
-    rows, seen = [], set()
-    for lo in range(1, LAST_RANK + 1, CHUNK):
-        url = f"{BASE_URL}?rankRange={lo}-{lo + CHUNK - 1}"
-        got = None
-        for attempt in (1, 2):
-            try:
-                page.goto(url, timeout=60000, wait_until="domcontentloaded")
-                page.wait_for_selector("tr.lower-row", state="attached", timeout=30000)
-                page.wait_for_timeout(1000)
-                got = page.evaluate(_ROWS_JS)
+    """Every ranked player: [{name, slug, id, rank, country}] from Flashscore ('Show more' loads the whole list)."""
+    try:
+        page.goto(URL, timeout=60000, wait_until="domcontentloaded")
+        page.wait_for_selector(".rankingTable__row", state="attached", timeout=40000)
+        page.wait_for_timeout(1500)
+        for _ in range(3):
+            # one click on "Show more" loads the rest of the list (about 2,300 players)
+            page.evaluate("""() => { const b = Array.from(document.querySelectorAll('button')).find(e => /^show more$/i.test((e.textContent || '').trim())); if (b) b.click(); }""")
+            page.wait_for_timeout(4000)
+            if page.evaluate("document.querySelectorAll('.rankingTable__row').length") >= MIN_PLAYERS:
                 break
-            except Exception as e:
-                print(f"  [!] ATP rankings {lo}-{lo + CHUNK - 1}, try {attempt}: {str(e)[:100]}")
-                LOG.append({"step": "atp rankings page", "range": f"{lo}-{lo + CHUNK - 1}", "error": str(e)[:100], "page": _note(page)})
-        if got is None:
-            if not rows:
-                return []          # the very first piece failed: the site is not answering, stop
-            break
-        for r in got:
-            if r["id"] not in seen:
-                seen.add(r["id"])
-                rows.append(r)
-        print(f"  ranks {lo}-{lo + CHUNK - 1}: {len(got)} players")
-        if len(got) < CHUNK // 2:
-            break
-    print(f"ATP rankings page: {len(rows)} players.")
-    return rows
+        rows = page.evaluate(_ROWS_JS)
+        m = re.search(r"Rankings \((\d{2})\.(\d{2})\.(\d{4})\)", page.inner_text("body"))
+        asof = date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else None
+    except Exception as e:
+        print(f"  [!] could not read the rankings page: {str(e)[:150]}")
+        LOG.append({"step": "rankings page", "error": str(e)[:150], "page": _note(page)})
+        return [], None
+    print(f"Rankings page: {len(rows)} players, dated {asof}.")
+    return rows, asof
 
 
 def lookup(page, players, cache, ranks_out, today=None):
     today = today or date.today()
-    rows = read_list(page)
+    rows, page_date = read_list(page)
     if len(rows) < MIN_PLAYERS:
         print(f"ATP rankings: only {len(rows)} players read, keeping the old rankings.")
         LOG.append({"step": "atp rankings", "players": len(rows), "kept_old": True})
         _fill_out(players, cache, ranks_out)
         return
-    # name tokens come from the address: 'juan-manuel-cerundolo' -> juan manuel cerundolo
-    ranked = []
-    for r in rows:
-        name = r["slug"].replace("-", " ")
-        ranked.append((toks(name), name, r))
+    ranked = [(set(toks(r["name"])), r) for r in rows]
     by_key = {}
-    for t, name, r in ranked:
-        by_key.setdefault(" ".join(sorted(t)), []).append((name, r))
-    asof = monday_of(today).isoformat()
+    for t, r in ranked:
+        by_key.setdefault(" ".join(sorted(t)), []).append(r)
+    asof = monday_of(page_date or today).isoformat()
     found = 0
     for p in players:
-        rt = toks(p["name"])
+        rt = set(toks(p["name"]))
         hits = list(by_key.get(" ".join(sorted(rt)), []))
-        if not hits:
-            hits = [(name, r) for t, name, r in ranked
-                    if t and rt and t[0] == rt[0] and t[-1] == rt[-1] and len(set(t) & set(rt)) >= 2]
+        if not hits and len(rt) >= 2:
+            # one side has an extra middle name: every word of the shorter name is in the longer one
+            hits = [r for t, r in ranked if len(t & rt) >= 2 and (t <= rt or rt <= t)]
         c = cache.get(p["id"]) or {}
         if hits:
-            name, r = sorted(hits, key=lambda x: x[1]["rank"])[0]
+            r = sorted(hits, key=lambda x: x["rank"])[0]
             found += 1
-            new = {"found": True, "slug": c.get("slug", ""), "atp": r["slug"] + "/" + r["id"], "rank": r["rank"],
-                   "country": c.get("country") or COUNTRY.get(r["flag"], ""), "asof": asof}
+            new = {"found": True, "slug": c.get("slug", ""), "fs": r["slug"] + "/" + r["id"], "rank": r["rank"],
+                   "country": c.get("country") or FIX_COUNTRY.get(r["country"], r["country"]), "asof": asof}
             if c.get("best"):
                 new["best"] = c["best"]
             cache[p["id"]] = new
         elif c.get("found"):
-            # was ranked before, not on the list now: no longer ranked
-            c.pop("rank", None)
+            c.pop("rank", None)       # was ranked before, not on the list now: no longer ranked
             c["asof"] = asof
             cache[p["id"]] = c
         else:
             cache[p["id"]] = {"found": False, "asof": asof}
     print(f"ATP rankings: {found} of {len(players)} roster players are ranked.")
-    LOG.append({"step": "atp rankings", "players": len(rows), "matched": found})
+    LOG.append({"step": "atp rankings", "players": len(rows), "matched": found, "asof": asof})
     _fill_out(players, cache, ranks_out)
 
 
