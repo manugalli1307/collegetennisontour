@@ -28,6 +28,7 @@ from playwright.sync_api import sync_playwright
 
 import rankings_data
 import atp_rank
+import fs_data
 import te_data
 import itf_scraper as itf
 import tennis_tracker as tt
@@ -454,12 +455,12 @@ def main():
             except Exception as e:
                 print(f"    [!] problem: {e}")
 
-        # ATP Challengers and ATP Tour (tennisexplorer.com). A failure here never affects the ITF data.
+        # ATP Challengers and ATP Tour (flashscore.com). A failure here never affects the ITF data.
         print("\n" + "=" * 50 + "\nATP Challenger and ATP Tour\n" + "=" * 50)
         try:
             te_cache = load_json("te_players.json", {})
             try:
-                recs, ok, ents, ms, drw = te_data.collect(
+                recs, ok, ents, ms, drw = fs_data.collect(
                     page, today, args.back_days, args.ahead_days, itf.classify, roster_ids_for, prepared, id_by_key,
                     te_cache, only=args.only, limit=args.max_tournaments)
             finally:
@@ -564,7 +565,7 @@ def main():
                     m["round"] = r
 
     tlist = sorted(tournaments.values(), key=lambda r: (r["start"], r["name"]))
-    save_json("scrape_log.json", {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "atp": te_data.LOG, "ranks": rankings_data.LOG + atp_rank.LOG})
+    save_json("scrape_log.json", {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "atp": te_data.LOG + fs_data.LOG, "ranks": rankings_data.LOG + atp_rank.LOG})
     save_json("players.json", players)
     save_json("tournaments.json", tlist)
     save_json("entries.json", entries)
