@@ -246710,8 +246710,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Sebastian Heinrich",
+    "country": "GER",
     "seed": "",
     "winner": false,
     "roster": []
@@ -246741,7 +246741,7 @@
     "name": "Essa Qabazard",
     "country": "KUW",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -246751,19 +246751,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "3"
     ]
    ],
    "live": false
@@ -246773,7 +246769,7 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
+    "name": "Ruslan Serazhetdinov",
     "country": "",
     "seed": "",
     "winner": false,
@@ -246818,24 +246814,20 @@
     "name": "Kris van Wyk",
     "country": "RSA",
     "seed": "8",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-weber-state-kris-van-wyk"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "3",
+     "6"
     ]
    ],
    "live": false
@@ -246848,12 +246840,43 @@
     "name": "Gabriele Bosio",
     "country": "ITA",
     "seed": "3",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
     "name": "Sulaiman Syed",
     "country": "USA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 1,
+   "sets": [
+    [
+     "6",
+     "4"
+    ],
+    [
+     "6",
+     "0"
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tun-2026-055",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
+    "name": "Hugo Maurice",
+    "country": "FRA",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Nicolas Robert",
+    "country": "FRA",
     "seed": "",
     "winner": false,
     "roster": []
@@ -246880,14 +246903,14 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Vaal Urankar",
+    "country": "SLO",
     "seed": "",
     "winner": false,
     "roster": []
    },
    "p2": {
-    "name": "Nicolas Robert",
+    "name": "Sam Olszakowski",
     "country": "FRA",
     "seed": "",
     "winner": false,
@@ -246955,7 +246978,7 @@
     "name": "Hazem Naw",
     "country": "SYR",
     "seed": "7",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -246965,19 +246988,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "0"
     ]
    ],
    "live": false
@@ -246987,8 +247006,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Facundo Grasso",
+    "country": "ARG",
     "seed": "",
     "winner": false,
     "roster": []
@@ -247022,8 +247041,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Malek El-Qurneh",
+    "country": "JOR",
     "seed": "",
     "winner": false,
     "roster": []
@@ -247129,7 +247148,7 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
+    "name": "Ivan Dorokhov",
     "country": "",
     "seed": "",
     "winner": false,
@@ -247171,8 +247190,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Omar Knani",
+    "country": "TUN",
     "seed": "",
     "winner": false,
     "roster": []
@@ -247209,6 +247228,148 @@
     "name": "Toufik Sahtali",
     "country": "ALG",
     "seed": "2",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tun-2026-055",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Essa Qabazard",
+    "country": "KUW",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tun-2026-055",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Kris van Wyk",
+    "country": "RSA",
+    "seed": "8",
+    "winner": false,
+    "roster": [
+     "alumni-weber-state-kris-van-wyk"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tun-2026-055",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Gabriele Bosio",
+    "country": "ITA",
+    "seed": "3",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-tun-2026-055",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
+    "name": "Hazem Naw",
+    "country": "SYR",
+    "seed": "7",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "",
+    "country": "",
+    "seed": "",
     "winner": false,
     "roster": []
    },
@@ -247416,7 +247577,7 @@
     "name": "Calvin Mueller",
     "country": "GER",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-nebraska-calvin-mueller"
     ]
@@ -247428,19 +247589,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "3"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "7",
+     "5"
     ]
    ],
    "live": false
@@ -247802,6 +247959,43 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
+    "name": "",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Calvin Mueller",
+    "country": "GER",
+    "seed": "",
+    "winner": false,
+    "roster": [
+     "alumni-nebraska-calvin-mueller"
+    ]
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-ina-2026-006",
+   "draw": "Main Draw",
+   "round": "2nd Round",
+   "p1": {
     "name": "Sasikumar Mukund",
     "country": "IND",
     "seed": "",
@@ -247911,11 +248105,13 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Youssef Kadiri Hassani",
+    "country": "MAR",
     "seed": "",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-nevada-youssef-kadiri-hassani"
+    ]
    },
    "p2": {
     "name": "Ali Missoum",
@@ -247946,8 +248142,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Abdelaziz Guennouni",
+    "country": "MAR",
     "seed": "",
     "winner": false,
     "roster": []
@@ -248053,6 +248249,41 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
+    "name": "Amine Fahim",
+    "country": "MAR",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Egor Khotchenkov",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "winner": 0,
+   "sets": [
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "live": false
+  },
+  {
+   "tournament": "m-itf-mar-2026-007",
+   "draw": "Main Draw",
+   "round": "1st Round",
+   "p1": {
     "name": "Adrian Andreev",
     "country": "BUL",
     "seed": "",
@@ -248060,8 +248291,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Federico Guarducci",
+    "country": "ITA",
     "seed": "",
     "winner": false,
     "roster": []
@@ -248132,8 +248363,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Bruno Pujol Navarro",
+    "country": "ESP",
     "seed": "",
     "winner": false,
     "roster": []
@@ -248234,8 +248465,8 @@
    "draw": "Main Draw",
    "round": "1st Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Juan Esteban Inostroza Alfaro",
+    "country": "CHI",
     "seed": "",
     "winner": false,
     "roster": []
@@ -248276,8 +248507,8 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
+    "name": "Gabriele Pennaforti",
+    "country": "ITA",
     "seed": "",
     "winner": false,
     "roster": []
