@@ -9558,114 +9558,6 @@
   "match": "draw"
  },
  {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "university-of-florida-alaa-trifi",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "alumni-weber-state-kris-van-wyk",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tun-2026-055",
-  "player": "lipscomb-giovanni-ciocca",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-nevada-moez-echargui",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-florida-state-aziz-dougaz",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-saint-marys-california-arthur-weber",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-toledo-pawit-sornlaksup",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "texas-a-m-university-kriish-tyagi",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-nebraska-calvin-mueller",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ina-2026-006",
-  "player": "alumni-hawaii-azuma-visaya",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "usc-branko-djuric",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "louisville-walid-ahouda",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-ucf-yassine-dlimi",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-kentucky-taha-baadi",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-tennessee-younes-lalami",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-loyola-marymount-yassine-smiej",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2026-007",
-  "player": "alumni-nevada-youssef-kadiri-hassani",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
   "tournament": "m-itf-tur-2026-032",
   "player": "alumni-oklahoma-state-alessio-basile",
   "section": "Main Draw",
@@ -10580,6 +10472,96 @@
  {
   "tournament": "m-itf-tun-2026-054",
   "player": "alumni-north-carolina-roan-jones",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-tun-2026-055",
+  "player": "alumni-weber-state-kris-van-wyk",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-tun-2026-055",
+  "player": "lipscomb-giovanni-ciocca",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-tun-2026-055",
+  "player": "university-of-florida-alaa-trifi",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-saint-marys-california-arthur-weber",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-toledo-pawit-sornlaksup",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-florida-state-aziz-dougaz",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-hawaii-azuma-visaya",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "player": "alumni-nevada-moez-echargui",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "player": "alumni-kentucky-taha-baadi",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "player": "alumni-tennessee-younes-lalami",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "player": "louisville-walid-ahouda",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "player": "alumni-ucf-yassine-dlimi",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "player": "usc-branko-djuric",
   "section": "Main Draw",
   "match": "draw"
  }
