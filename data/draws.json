@@ -248318,7 +248318,7 @@
     "name": "Calvin Hemery",
     "country": "FRA",
     "seed": "1",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
    "p2": {
@@ -248328,19 +248328,15 @@
     "winner": false,
     "roster": []
    },
-   "winner": 0,
+   "winner": 1,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "6",
+     "2"
     ]
    ],
    "live": false
@@ -248426,22 +248422,22 @@
     "name": "Alex Marti Pujolras",
     "country": "ESP",
     "seed": "8",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
+     "1",
+     "6"
     ]
    ],
    "live": false
@@ -248492,22 +248488,18 @@
     "name": "Egor Khotchenkov",
     "country": "",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "0",
+     "6"
     ],
     [
-     "",
-     ""
-    ],
-    [
-     "",
-     ""
+     "2",
+     "6"
     ]
    ],
    "live": false
@@ -248527,22 +248519,22 @@
     "name": "Federico Guarducci",
     "country": "ITA",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": []
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "2",
+     "6"
     ],
     [
-     "",
-     ""
+     "6",
+     "0"
     ],
     [
-     "",
-     ""
+     "3",
+     "6"
     ]
    ],
    "live": false
@@ -248663,24 +248655,24 @@
     "name": "Yassine Dlimi",
     "country": "MAR",
     "seed": "",
-    "winner": false,
+    "winner": true,
     "roster": [
      "alumni-ucf-yassine-dlimi"
     ]
    },
-   "winner": 0,
+   "winner": 2,
    "sets": [
     [
-     "",
-     ""
+     "6",
+     "4"
     ],
     [
-     "",
-     ""
+     "4",
+     "6"
     ],
     [
-     "",
-     ""
+     "5",
+     "7"
     ]
    ],
    "live": false
@@ -248855,9 +248847,9 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Calvin Hemery",
+    "country": "FRA",
+    "seed": "1",
     "winner": false,
     "roster": []
    },
@@ -248899,9 +248891,9 @@
     "roster": []
    },
    "p2": {
-    "name": "",
-    "country": "",
-    "seed": "",
+    "name": "Alex Marti Pujolras",
+    "country": "ESP",
+    "seed": "8",
     "winner": false,
     "roster": []
    },
@@ -248934,7 +248926,7 @@
     "roster": []
    },
    "p2": {
-    "name": "",
+    "name": "Egor Khotchenkov",
     "country": "",
     "seed": "",
     "winner": false,
@@ -248962,8 +248954,8 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Federico Guarducci",
+    "country": "ITA",
     "seed": "",
     "winner": false,
     "roster": []
@@ -249032,11 +249024,13 @@
    "draw": "Main Draw",
    "round": "2nd Round",
    "p1": {
-    "name": "",
-    "country": "",
+    "name": "Yassine Dlimi",
+    "country": "MAR",
     "seed": "",
     "winner": false,
-    "roster": []
+    "roster": [
+     "alumni-ucf-yassine-dlimi"
+    ]
    },
    "p2": {
     "name": "Tiago Pereira",

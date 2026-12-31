@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T18:29:13+00:00",
+ "updated": "2026-12-31T01:51:14+00:00",
  "atp": [
   {
    "step": "calendar 2026",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Six Kings Slam 2026, Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Six Kings Slam 2026 Final, Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0'"
+   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
   },
   {
    "step": "calendar 2027",
    "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Six Kings Slam 2026, Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Six Kings Slam 2026 Final, Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0'"
+   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
   },
   {
    "step": "challenger levels",

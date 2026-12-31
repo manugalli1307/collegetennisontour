@@ -107811,22 +107811,22 @@
    "name": "Alex Marti Pujolras",
    "country": "ESP",
    "seed": "8",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "2",
+    "6"
    ],
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
+    "1",
+    "6"
    ]
   ],
   "live": false
@@ -107881,24 +107881,24 @@
    "name": "Yassine Dlimi",
    "country": "MAR",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-ucf-yassine-dlimi"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "6",
+    "4"
    ],
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
+    "5",
+    "7"
    ]
   ],
   "live": false
@@ -107941,9 +107941,9 @@
   "draw": "Main Draw",
   "round": "2nd Round",
   "p1": {
-   "name": "",
-   "country": "",
-   "seed": "",
+   "name": "Calvin Hemery",
+   "country": "FRA",
+   "seed": "1",
    "winner": false,
    "roster": []
   },
@@ -107955,6 +107955,43 @@
    "roster": [
     "alumni-nevada-youssef-kadiri-hassani"
    ]
+  },
+  "winner": 0,
+  "sets": [
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-mar-2026-007",
+  "draw": "Main Draw",
+  "round": "2nd Round",
+  "p1": {
+   "name": "Yassine Dlimi",
+   "country": "MAR",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-ucf-yassine-dlimi"
+   ]
+  },
+  "p2": {
+   "name": "Tiago Pereira",
+   "country": "POR",
+   "seed": "3",
+   "winner": false,
+   "roster": []
   },
   "winner": 0,
   "sets": [

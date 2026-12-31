@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:29:13+00:00",
+ "updated": "2026-12-31T01:51:14+00:00",
  "window": {
   "back_days": 14,
   "ahead_days": 21
@@ -7,8 +7,8 @@
  "counts": {
   "players": 405,
   "alumni": 441,
-  "tournaments": 199,
-  "entries": 1762,
-  "matches": 2994
+  "tournaments": 221,
+  "entries": 1957,
+  "matches": 2995
  }
 }
