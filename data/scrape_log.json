@@ -1,23 +1,71 @@
 {
- "updated": "2026-12-31T01:51:14+00:00",
+ "updated": "2026-12-31T17:27:18+00:00",
  "atp": [
   {
-   "step": "calendar 2026",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
+   "step": "matches",
+   "path": "/tennis/challenger-men-singles/blumenau/fixtures/",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
+   "page": "title='Challenger Men - Singles Blumenau Fixtures - Tennis/Challenger Men - Singles' body='Challenger Men - Singles Blumenau Schedule, Challenger Men - Singles Blumenau Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKETBALL HOC'"
   },
   {
-   "step": "calendar 2027",
-   "error": "Page.wait_for_selector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"tr[data-type]\")\n",
-   "page": "title='Tennis Live Scores, Tennis Results - ATP, WTA | Flashscore.com' body='Tennis Live Scores, Tennis Results, Tennis Today, ATP, WTA\\nAdvertisement\\nSkip to main content\\nSCORES\\nNEWS\\nLOGIN\\nFAVORITES\\n0\\nFOOTBALL\\nTENNIS\\nBASKETBALL'"
+   "step": "event",
+   "id": "fs-blumenau-2026",
+   "name": "Blumenau Challenger",
+   "status": "past",
+   "matches": 21,
+   "roster": 4,
+   "entries": 0
   },
   {
-   "step": "challenger levels",
-   "found": 0
+   "step": "matches",
+   "path": "/tennis/challenger-men-singles/guanzate/fixtures/",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
+   "page": "title='Challenger Men - Singles Guanzate Fixtures - Tennis/Challenger Men - Singles' body='Challenger Men - Singles Guanzate Schedule, Challenger Men - Singles Guanzate Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKETBALL HOC'"
   },
   {
-   "step": "profiles opened",
-   "count": 0
+   "step": "event",
+   "id": "fs-guanzate-2026",
+   "name": "Guanzate Challenger",
+   "status": "past",
+   "matches": 20,
+   "roster": 5,
+   "entries": 0
+  },
+  {
+   "step": "matches",
+   "path": "/tennis/challenger-men-singles/la-paz-2/fixtures/",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
+   "page": "title='Challenger Men - Singles La Paz 2 Fixtures - Tennis/Challenger Men - Singles' body='Challenger Men - Singles La Paz 2 Schedule, Challenger Men - Singles La Paz 2 Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKETBALL HOC'"
+  },
+  {
+   "step": "event",
+   "id": "fs-la-paz-2-2026",
+   "name": "La Paz 2 Challenger",
+   "status": "past",
+   "matches": 21,
+   "roster": 13,
+   "entries": 0
+  },
+  {
+   "step": "matches",
+   "path": "/tennis/challenger-men-singles/nonthaburi-4/fixtures/",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
+   "page": "title='Challenger Men - Singles Nonthaburi 4 Fixtures - Tennis/Challenger Men - Singles' body='Challenger Men - Singles Nonthaburi 4 Schedule, Challenger Men - Singles Nonthaburi 4 Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKET'"
+  },
+  {
+   "step": "event",
+   "id": "fs-nonthaburi-4-2026",
+   "name": "Nonthaburi 4 Challenger",
+   "status": "past",
+   "matches": 21,
+   "roster": 2,
+   "entries": 0
+  },
+  {
+   "step": "matches",
+   "path": "/tennis/atp-singles/next-gen-finals-reggio-calabria/fixtures/",
+   "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
+   "page": "title='ATP Next Gen Finals - Reggio Calabria Fixtures - Tennis/ATP - Singles' body='ATP Next Gen Finals - Reggio Calabria Schedule, ATP Next Gen Finals - Reggio Calabria Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKET'"
   }
  ],
  "ranks": [

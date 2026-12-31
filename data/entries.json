@@ -10129,6 +10129,12 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
+  "player": "usc-maxwell-exsted",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-002",
   "player": "alumni-oregon-quinn-vandecasteele",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10177,6 +10183,12 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
+  "player": "alumni-ucsb-gianluca-brunkow",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-002",
   "player": "alumni-ucsb-lucca-liu",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10207,12 +10219,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
-  "player": "usc-maxwell-exsted",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
   "player": "princeton-landon-ardila",
   "section": "Qualifying",
   "match": "full name"
@@ -10225,7 +10231,13 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
-  "player": "grand-canyon-charlie-pade",
+  "player": "san-diego-state-finn-willman",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-002",
+  "player": "california-timofey-stepanov",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10238,12 +10250,6 @@
  {
   "tournament": "m-itf-usa-2027-002",
   "player": "alumni-texas-a-m-university-noah-schachter",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-ucsb-gianluca-brunkow",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10262,12 +10268,6 @@
  {
   "tournament": "m-itf-usa-2027-002",
   "player": "alumni-arizona-state-nathan-ponwith",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-florida-state-corey-craig",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10471,12 +10471,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-001",
-  "player": "kentucky-nicolas-arseneault",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-001",
   "player": "alumni-michigan-state-ozan-baris",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10532,6 +10526,12 @@
  {
   "tournament": "m-itf-usa-2027-001",
   "player": "texas-a-m-university-togan-tokac",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-001",
+  "player": "university-of-notre-dame-evan-lee",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10860,6 +10860,12 @@
   "match": "full name"
  },
  {
+  "tournament": "m-itf-ger-2027-001",
+  "player": "alumni-san-francisco-moritz-hoffmann",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
   "tournament": "m-itf-usa-2027-004",
   "player": "california-fryderyk-lechno-wasiutynski",
   "section": "Main Draw Direct Acceptance",
@@ -10969,12 +10975,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-004",
-  "player": "alumni-unc-wilmington-reece-falck",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-004",
   "player": "alumni-north-carolina-joshua-peck",
   "section": "Qualifying",
   "match": "full name"
@@ -10994,6 +10994,12 @@
  {
   "tournament": "m-itf-usa-2027-004",
   "player": "alumni-arizona-state-nathan-ponwith",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-004",
+  "player": "alumni-university-of-texas-at-austin-jonah-braswell",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11072,12 +11078,6 @@
  {
   "tournament": "m-itf-ind-2027-001",
   "player": "alumni-jacksonville-state-ivan-marrero-curbelo",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-ind-2027-001",
-  "player": "alumni-kentucky-alafia-ayeni",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -11738,6 +11738,114 @@
  {
   "tournament": "m-itf-mar-2026-007",
   "player": "usc-branko-djuric",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-blumenau-2026",
+  "player": "alumni-auburn-lorenzo-rodriguez",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-blumenau-2026",
+  "player": "alumni-texas-tech-franco-ribero",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-blumenau-2026",
+  "player": "ucf-nicolas-oliveira",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-guanzate-2026",
+  "player": "alumni-university-of-texas-at-austin-gabriel-debru",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-guanzate-2026",
+  "player": "tcu-oliver-bonding",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-guanzate-2026",
+  "player": "alumni-university-of-illinois-at-urbana-champaign-kenta-miyoshi",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-guanzate-2026",
+  "player": "alumni-vcu-matisse-bobichon",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-university-of-oklahoma-luis-carlos-alvarez",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-utsa-alan-magadan",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "university-of-oklahoma-luciano-ambrogi",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-university-of-florida-adhithya-ganesan",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-old-dominion-brandon-perez",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-university-of-south-carolina-lucas-andrade-da-silva",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-university-of-florida-lorenzo-claverie",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "middle-tennessee-santiago-lora",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-lsu-boris-arias",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-la-paz-2-2026",
+  "player": "alumni-baylor-university-ryan-dickerson",
+  "section": "Main Draw",
+  "match": "draw"
+ },
+ {
+  "tournament": "fs-nonthaburi-4-2026",
+  "player": "alumni-toledo-pawit-sornlaksup",
   "section": "Main Draw",
   "match": "draw"
  }

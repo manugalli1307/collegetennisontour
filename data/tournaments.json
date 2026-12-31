@@ -2154,6 +2154,39 @@
   "prize": 2000000
  },
  {
+  "id": "fs-blumenau-2026",
+  "name": "Blumenau Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "Brazil",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "status": "past",
+  "url": "https://www.flashscore.com/tennis/challenger-men-singles/blumenau/"
+ },
+ {
+  "id": "fs-guanzate-2026",
+  "name": "Guanzate Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "Italy",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "status": "past",
+  "url": "https://www.flashscore.com/tennis/challenger-men-singles/guanzate/"
+ },
+ {
+  "id": "fs-la-paz-2-2026",
+  "name": "La Paz 2 Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "Bolivia",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "status": "past",
+  "url": "https://www.flashscore.com/tennis/challenger-men-singles/la-paz-2/"
+ },
+ {
   "id": "m-itf-tur-2026-033",
   "name": "M15 Antalya",
   "category": "M15",
@@ -2240,6 +2273,17 @@
   "end": "2026-12-20",
   "status": "past",
   "url": "https://www.itftennis.com/en/tournament/m25-tauranga/nzl/2026/m-itf-nzl-2026-003/"
+ },
+ {
+  "id": "fs-nonthaburi-4-2026",
+  "name": "Nonthaburi 4 Challenger",
+  "category": "ATP Challenger",
+  "tour": "ATP Challenger",
+  "country": "Thailand",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "status": "past",
+  "url": "https://www.flashscore.com/tennis/challenger-men-singles/nonthaburi-4/"
  },
  {
   "id": "m-itf-tur-2026-034",
