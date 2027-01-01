@@ -10129,37 +10129,25 @@
  },
  {
   "tournament": "m-itf-tur-2027-001",
+  "player": "south-carolina-state-cagan-efe-tufekci",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-001",
   "player": "alumni-pepperdine-maximilian-homberg",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
  {
   "tournament": "m-itf-tur-2027-001",
-  "player": "south-carolina-state-cagan-efe-tufekci",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tur-2027-001",
-  "player": "alumni-arizona-state-justin-roberts",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-tur-2027-001",
   "player": "alumni-virginia-tech-hugo-maia",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-esp-2027-003",
-  "player": "university-of-georgia-julian-alonso",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
  {
   "tournament": "m-itf-esp-2027-003",
-  "player": "alumni-washburn-ivan-ivanov",
+  "player": "university-of-georgia-julian-alonso",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
@@ -10177,6 +10165,12 @@
  },
  {
   "tournament": "m-itf-esp-2027-003",
+  "player": "alumni-lsu-matias-ponce-de-leon-gomila",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-003",
   "player": "mississippi-state-pepijn-bastiaansen",
   "section": "Qualifying",
   "match": "full name"
@@ -10189,19 +10183,7 @@
  },
  {
   "tournament": "m-itf-esp-2027-003",
-  "player": "alumni-lsu-matias-ponce-de-leon-gomila",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-esp-2027-003",
   "player": "alumni-keiser-didrik-liljekvist",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-esp-2027-003",
-  "player": "alumni-uc-irvine-hiroki-sakagawa",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10303,6 +10285,12 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
+  "player": "alumni-texas-a-m-university-noah-schachter",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-usa-2027-002",
   "player": "alumni-ucsb-gianluca-brunkow",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10311,12 +10299,6 @@
   "tournament": "m-itf-usa-2027-002",
   "player": "alumni-ucsb-lucca-liu",
   "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "university-of-san-diego-neo-niedner",
-  "section": "Qualifying",
   "match": "full name"
  },
  {
@@ -10363,18 +10345,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-pepperdine-christopher-papa",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-texas-a-m-university-noah-schachter",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
   "player": "alumni-baylor-university-jacob-brumm",
   "section": "Qualifying",
   "match": "full name"
@@ -10382,12 +10352,6 @@
  {
   "tournament": "m-itf-usa-2027-002",
   "player": "alumni-desert-elijah-strode",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-arizona-state-nathan-ponwith",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10435,12 +10399,6 @@
  },
  {
   "tournament": "m-itf-mar-2027-001",
-  "player": "alumni-tennessee-younes-lalami",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-mar-2027-001",
   "player": "alumni-loyola-marymount-yassine-smiej",
   "section": "Qualifying",
   "match": "full name"
@@ -10477,12 +10435,6 @@
  },
  {
   "tournament": "m-itf-fra-2027-002",
-  "player": "alumni-duke-andreja-petrovic",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-fra-2027-002",
   "player": "alumni-santa-clara-guillaume-dalmasso",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10495,14 +10447,8 @@
  },
  {
   "tournament": "m-itf-fra-2027-002",
-  "player": "alumni-ole-miss-nikola-slavic",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-fra-2027-002",
   "player": "alumni-arkansas-alexandre-reco",
-  "section": "Qualifying",
+  "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
  {
@@ -11142,6 +11088,12 @@
   "match": "full name"
  },
  {
+  "tournament": "m-itf-usa-2027-004",
+  "player": "alumni-unlv-alex-kobelt",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
   "tournament": "m-itf-tur-2027-002",
   "player": "alumni-cornell-radu-mihai-papoe",
   "section": "Main Draw Direct Acceptance",
@@ -11204,6 +11156,12 @@
  {
   "tournament": "m-itf-ind-2027-001",
   "player": "texas-a-m-university-kriish-tyagi",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-001",
+  "player": "alumni-pepperdine-zach-stephens",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11287,6 +11245,552 @@
  },
  {
   "tournament": "m-itf-chi-2027-001",
+  "player": "alumni-utah-gonzalo-zeitune",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-university-of-florida-oliver-crawford",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-utsa-tiago-torres",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-yale-vignesh-gogineni",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "texas-a-m-university-kriish-tyagi",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-texas-a-m-university-stefan-storch",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-ind-2027-002",
+  "player": "alumni-kentucky-parth-aggarwal",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-university-of-south-carolina-paul-jubb",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-utsa-tiago-torres",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-pepperdine-adrian-oetzbach",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-usc-peter-makk",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-tcu-pedro-vives-marcos",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "university-of-texas-at-austin-tomasz-berkieta",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-kentucky-millen-hurrion",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-michigan-nino-ehrenschneider",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-duke-andreja-petrovic",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-university-of-texas-at-austin-kalin-ivanovski",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-nc-state-rafael-izquierdo-luque",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-arkansas-alexandre-reco",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-vcu-charles-bertimon",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-louisville-etienne-donnet",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-tennessee-filip-pieczonka",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-university-of-florida-pablo-perez-ramos",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-middle-tennessee-francisco-rocha",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-alabama-jeremy-gschwendtner",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-vcu-maxence-bertimon",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-university-of-georgia-william-jansen",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-north-carolina-roan-jones",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-utsa-tiago-torres",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-university-of-texas-at-austin-gilles-arnaud-bailly",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-kentucky-millen-hurrion",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-pepperdine-adrian-oetzbach",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-usc-peter-makk",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "university-of-texas-at-austin-tomasz-berkieta",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-michigan-nino-ehrenschneider",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-university-of-texas-at-austin-kalin-ivanovski",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-nc-state-rafael-izquierdo-luque",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-arkansas-alexandre-reco",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-louisville-etienne-donnet",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-tennessee-filip-pieczonka",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-florida-state-marcus-walters",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-mississippi-state-benito-sanchez-martinez",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-alabama-jeremy-gschwendtner",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-vcu-maxence-bertimon",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tun-2027-003",
+  "player": "alumni-north-carolina-roan-jones",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-utsa-tiago-torres",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-kentucky-millen-hurrion",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-duke-andreja-petrovic",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-arkansas-alexandre-reco",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-vcu-charles-bertimon",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-louisville-etienne-donnet",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-tennessee-filip-pieczonka",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-florida-state-marcus-walters",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-university-of-florida-pablo-perez-ramos",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-middle-tennessee-francisco-rocha",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-university-of-texas-at-austin-pierre-yves-bailly",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-alabama-jeremy-gschwendtner",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-fra-2027-003",
+  "player": "alumni-university-of-georgia-william-jansen",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-cornell-radu-mihai-papoe",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-utsa-tiago-torres",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "baylor-university-zsombor-velcz",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-pepperdine-adrian-oetzbach",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-nc-state-rafael-izquierdo-luque",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-tennessee-filip-pieczonka",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-middle-tennessee-francisco-rocha",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-oregon-vlad-cristian-breazu",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-north-carolina-roan-jones",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-loyola-marymount-yassine-smiej",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-usc-wojciech-marek",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-baylor-university-matias-soto",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-wichita-state-murkel-dellien",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-pepperdine-adrian-oetzbach",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-university-of-arizona-herman-hoeyeraal",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "charlotte-massimo-pizzigoni",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-university-of-georgia-tristan-mccormick",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-university-of-georgia-ryan-colby",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-nebraska-calvin-mueller",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-university-of-florida-adhithya-ganesan",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-alabama-jeremy-gschwendtner",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-usf-peter-bertran",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-arizona-state-justin-roberts",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-tulane-rafael-de-alba",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-loyola-marymount-yassine-smiej",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-university-of-georgia-santiago-giamichelle",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-barry-adam-lynch",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-charlotte-ivan-dreycopp",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
+  "player": "alumni-north-carolina-logan-zapp",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-chi-2027-002",
   "player": "alumni-utah-gonzalo-zeitune",
   "section": "Qualifying",
   "match": "full name"

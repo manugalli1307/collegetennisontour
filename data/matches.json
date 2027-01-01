@@ -107343,7 +107343,7 @@
    "name": "Kasra Rahmani",
    "country": "IRI",
    "seed": "1",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -107355,19 +107355,15 @@
     "alumni-weber-state-kris-van-wyk"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "3"
    ]
   ],
   "live": false
@@ -107380,7 +107376,7 @@
    "name": "Gabriele Bosio",
    "country": "ITA",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
   "p2": {
@@ -107392,19 +107388,15 @@
     "lipscomb-giovanni-ciocca"
    ]
   },
-  "winner": 0,
+  "winner": 1,
   "sets": [
    [
-    "",
-    ""
+    "7",
+    "5"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "6",
+    "1"
    ]
   ],
   "live": false
@@ -107834,24 +107826,20 @@
    "name": "Aziz Dougaz",
    "country": "TUN",
    "seed": "3",
-   "winner": false,
+   "winner": true,
    "roster": [
     "alumni-florida-state-aziz-dougaz"
    ]
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "4",
+    "6"
    ],
    [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
@@ -107866,6 +107854,41 @@
    "seed": "7",
    "winner": false,
    "roster": []
+  },
+  "p2": {
+   "name": "Moez Echargui",
+   "country": "TUN",
+   "seed": "2",
+   "winner": true,
+   "roster": [
+    "alumni-nevada-moez-echargui"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "4",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "draw": "Main Draw",
+  "round": "Semi-finals",
+  "p1": {
+   "name": "Aziz Dougaz",
+   "country": "TUN",
+   "seed": "3",
+   "winner": false,
+   "roster": [
+    "alumni-florida-state-aziz-dougaz"
+   ]
   },
   "p2": {
    "name": "Moez Echargui",
@@ -108188,22 +108211,22 @@
    "name": "Kirill Kivattsev",
    "country": "",
    "seed": "",
-   "winner": false,
+   "winner": true,
    "roster": []
   },
-  "winner": 0,
+  "winner": 2,
   "sets": [
    [
-    "",
-    ""
+    "3",
+    "6"
    ],
    [
-    "",
-    ""
+    "7",
+    "6(4)"
    ],
    [
-    "",
-    ""
+    "4",
+    "6"
    ]
   ],
   "live": false
