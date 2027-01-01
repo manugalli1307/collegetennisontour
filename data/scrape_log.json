@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:50:13+00:00",
+ "updated": "2027-01-01T02:05:45+00:00",
  "atp": [
   {
    "step": "matches",
@@ -63,9 +63,18 @@
   },
   {
    "step": "matches",
-   "path": "/tennis/atp-singles/next-gen-finals-reggio-calabria/fixtures/",
+   "path": "/tennis/atp-singles/united-cup/results/",
    "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".event__match, ",
-   "page": "title='ATP Next Gen Finals - Reggio Calabria Fixtures - Tennis/ATP - Singles' body='ATP Next Gen Finals - Reggio Calabria Schedule, ATP Next Gen Finals - Reggio Calabria Fixtures, Upcoming Matches Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKET'"
+   "page": "title='ATP United Cup 2027 Results - Tennis/ATP - Singles' body=\"ATP United Cup 2027 Latest Results, ATP United Cup 2027 Current Season's Scores Advertisement Skip to main content SCORES NEWS LOGIN FAVORITES 0 FOOTBALL TENNIS BASKETBALL HOCKEY DARTS SNOOKER HANDBAL\""
+  },
+  {
+   "step": "event",
+   "id": "fs-united-cup-2026",
+   "name": "United Cup ATP",
+   "status": "current",
+   "matches": 0,
+   "roster": 0,
+   "entries": 5
   }
  ],
  "ranks": [

@@ -2352,6 +2352,17 @@
   "url": "https://www.itftennis.com/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/"
  },
  {
+  "id": "fs-united-cup-2026",
+  "name": "United Cup ATP",
+  "category": "ATP Tour",
+  "tour": "ATP Tour",
+  "country": "Australia",
+  "start": "2026-12-28",
+  "end": "2027-01-06",
+  "status": "current",
+  "url": "https://www.flashscore.com/tennis/atp-singles/united-cup/"
+ },
+ {
   "id": "m-itf-tur-2027-001",
   "name": "M15 Antalya",
   "category": "M15",
