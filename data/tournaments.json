@@ -2319,6 +2319,17 @@
   "url": "https://www.itftennis.com/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-054/"
  },
  {
+  "id": "fs-brisbane-2026",
+  "name": "Brisbane ATP",
+  "category": "ATP Tour",
+  "tour": "ATP Tour",
+  "country": "Australia",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "status": "current",
+  "url": "https://www.flashscore.com/tennis/atp-singles/brisbane/"
+ },
+ {
   "id": "m-itf-tun-2026-055",
   "name": "M15 Monastir",
   "category": "M15",

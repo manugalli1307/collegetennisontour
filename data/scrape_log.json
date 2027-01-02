@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:04:37+00:00",
+ "updated": "2027-01-02T02:13:07+00:00",
  "atp": [
   {
    "step": "matches",
@@ -60,6 +60,15 @@
    "matches": 21,
    "roster": 2,
    "entries": 0
+  },
+  {
+   "step": "event",
+   "id": "fs-brisbane-2026",
+   "name": "Brisbane ATP",
+   "status": "current",
+   "matches": 1,
+   "roster": 0,
+   "entries": 9
   },
   {
    "step": "event",

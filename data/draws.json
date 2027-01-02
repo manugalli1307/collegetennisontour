@@ -252418,6 +252418,43 @@
    "live": false
   }
  ],
+ "fs-brisbane-2026": [
+  {
+   "tournament": "fs-brisbane-2026",
+   "draw": "Qualifying",
+   "round": "Semifinals",
+   "p1": {
+    "name": "Soon Woo Kwon",
+    "country": "",
+    "seed": "",
+    "winner": false,
+    "roster": []
+   },
+   "p2": {
+    "name": "Henrique Rocha",
+    "country": "",
+    "seed": "",
+    "winner": true,
+    "roster": []
+   },
+   "winner": 2,
+   "sets": [
+    [
+     "6",
+     "4"
+    ],
+    [
+     "1",
+     "6"
+    ],
+    [
+     "4",
+     "6"
+    ]
+   ],
+   "live": false
+  }
+ ],
  "fs-united-cup-2026": [
   {
    "tournament": "fs-united-cup-2026",
