@@ -10285,12 +10285,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-002",
-  "player": "alumni-texas-a-m-university-noah-schachter",
-  "section": "Main Draw Direct Acceptance",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
   "player": "alumni-ucsb-gianluca-brunkow",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -10334,12 +10328,6 @@
  {
   "tournament": "m-itf-usa-2027-002",
   "player": "san-diego-state-finn-willman",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-002",
-  "player": "california-timofey-stepanov",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -10999,12 +10987,6 @@
  },
  {
   "tournament": "m-itf-usa-2027-004",
-  "player": "usc-maxwell-exsted",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-usa-2027-004",
   "player": "princeton-landon-ardila",
   "section": "Qualifying",
   "match": "full name"
@@ -11305,6 +11287,12 @@
  },
  {
   "tournament": "m-itf-esp-2027-005",
+  "player": "alumni-kentucky-millen-hurrion",
+  "section": "Main Draw Direct Acceptance",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-esp-2027-005",
   "player": "alumni-pepperdine-adrian-oetzbach",
   "section": "Main Draw Direct Acceptance",
   "match": "full name"
@@ -11329,7 +11317,7 @@
  },
  {
   "tournament": "m-itf-esp-2027-005",
-  "player": "alumni-kentucky-millen-hurrion",
+  "player": "baylor-university-zsombor-velcz",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11378,12 +11366,6 @@
  {
   "tournament": "m-itf-esp-2027-005",
   "player": "alumni-louisville-etienne-donnet",
-  "section": "Qualifying",
-  "match": "full name"
- },
- {
-  "tournament": "m-itf-esp-2027-005",
-  "player": "alumni-tennessee-filip-pieczonka",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11629,13 +11611,13 @@
  },
  {
   "tournament": "m-itf-tur-2027-003",
-  "player": "baylor-university-zsombor-velcz",
-  "section": "Qualifying",
+  "player": "alumni-pepperdine-adrian-oetzbach",
+  "section": "Main Draw Direct Acceptance",
   "match": "full name"
  },
  {
   "tournament": "m-itf-tur-2027-003",
-  "player": "alumni-pepperdine-adrian-oetzbach",
+  "player": "baylor-university-zsombor-velcz",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11678,6 +11660,12 @@
  {
   "tournament": "m-itf-tur-2027-003",
   "player": "alumni-usc-wojciech-marek",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "m-itf-tur-2027-003",
+  "player": "alumni-oklahoma-state-alessio-basile",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11797,7 +11785,13 @@
  },
  {
   "tournament": "fs-brisbane-2026",
-  "player": "alumni-tcu-jacob-fearnley",
+  "player": "alumni-stanford-nishesh-basavareddy",
+  "section": "Qualifying",
+  "match": "full name"
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "player": "alumni-wake-forest-borna-gojo",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11815,13 +11809,13 @@
  },
  {
   "tournament": "fs-brisbane-2026",
-  "player": "alumni-wake-forest-borna-gojo",
+  "player": "alumni-tcu-jacob-fearnley",
   "section": "Qualifying",
   "match": "full name"
  },
  {
   "tournament": "fs-brisbane-2026",
-  "player": "alumni-stanford-nishesh-basavareddy",
+  "player": "alumni-university-of-south-carolina-toby-samuel",
   "section": "Qualifying",
   "match": "full name"
  },
@@ -11857,6 +11851,12 @@
  },
  {
   "tournament": "fs-united-cup-2026",
+  "player": "alumni-stanford-arthur-fery",
+  "section": "Main Draw",
+  "match": "full name"
+ },
+ {
+  "tournament": "fs-united-cup-2026",
   "player": "alumni-usc-yannick-hanfmann",
   "section": "Main Draw",
   "match": "full name"
@@ -11864,12 +11864,6 @@
  {
   "tournament": "fs-united-cup-2026",
   "player": "alumni-north-carolina-rinky-hijikata",
-  "section": "Main Draw",
-  "match": "full name"
- },
- {
-  "tournament": "fs-united-cup-2026",
-  "player": "alumni-stanford-arthur-fery",
   "section": "Main Draw",
   "match": "full name"
  },

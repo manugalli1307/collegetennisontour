@@ -107894,6 +107894,39 @@
    "name": "Moez Echargui",
    "country": "TUN",
    "seed": "2",
+   "winner": true,
+   "roster": [
+    "alumni-nevada-moez-echargui"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "6(4)",
+    "7"
+   ],
+   [
+    "6(2)",
+    "7"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "m-itf-ina-2026-006",
+  "draw": "Main Draw",
+  "round": "Final",
+  "p1": {
+   "name": "Manas Dhamne",
+   "country": "IND",
+   "seed": "5",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Moez Echargui",
+   "country": "TUN",
+   "seed": "2",
    "winner": false,
    "roster": [
     "alumni-nevada-moez-echargui"
@@ -109059,6 +109092,247 @@
    [
     "5",
     "7"
+   ],
+   [
+    "0",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "draw": "Qualifying",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Sho Shimabukuro",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Nishesh Basavareddy",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-stanford-nishesh-basavareddy"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "3",
+    "6"
+   ],
+   [
+    "4",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "draw": "Qualifying",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Borna Gojo",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-wake-forest-borna-gojo"
+   ]
+  },
+  "p2": {
+   "name": "Otto Virtanen",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": []
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "4",
+    "6"
+   ],
+   [
+    "3",
+    "6"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "draw": "Qualifying",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Ethan Quinn",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-georgia-ethan-quinn"
+   ]
+  },
+  "p2": {
+   "name": "Casey Hoole",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-south-carolina-casey-hoole"
+   ]
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "5"
+   ],
+   [
+    "7",
+    "6(2)"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "draw": "Qualifying",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Jacob Fearnley",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-tcu-jacob-fearnley"
+   ]
+  },
+  "p2": {
+   "name": "Alexandre Muller",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "7",
+    "6(4)"
+   ],
+   [
+    "6",
+    "0"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-brisbane-2026",
+  "draw": "Qualifying",
+  "round": "Semifinals",
+  "p1": {
+   "name": "Toby Samuel",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": [
+    "alumni-university-of-south-carolina-toby-samuel"
+   ]
+  },
+  "p2": {
+   "name": "Stefano Travaglia",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": []
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "0",
+    "6"
+   ],
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6(6)",
+    "7"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-united-cup-2026",
+  "draw": "Main Draw",
+  "round": "Round",
+  "p1": {
+   "name": "Ben Shelton",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-university-of-florida-ben-shelton"
+   ]
+  },
+  "p2": {
+   "name": "Alexander Shevchenko",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "winner": 1,
+  "sets": [
+   [
+    "6",
+    "3"
+   ],
+   [
+    "6(5)",
+    "7"
+   ],
+   [
+    "7",
+    "5"
+   ]
+  ],
+  "live": false
+ },
+ {
+  "tournament": "fs-united-cup-2026",
+  "draw": "Main Draw",
+  "round": "Round",
+  "p1": {
+   "name": "Geoffrey Blancaneaux",
+   "country": "",
+   "seed": "",
+   "winner": false,
+   "roster": []
+  },
+  "p2": {
+   "name": "Arthur Fery",
+   "country": "",
+   "seed": "",
+   "winner": true,
+   "roster": [
+    "alumni-stanford-arthur-fery"
+   ]
+  },
+  "winner": 2,
+  "sets": [
+   [
+    "0",
+    "6"
    ],
    [
     "0",

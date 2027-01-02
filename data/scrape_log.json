@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:13:07+00:00",
+ "updated": "2027-01-02T17:33:07+00:00",
  "atp": [
   {
    "step": "matches",
@@ -66,17 +66,17 @@
    "id": "fs-brisbane-2026",
    "name": "Brisbane ATP",
    "status": "current",
-   "matches": 1,
-   "roster": 0,
-   "entries": 9
+   "matches": 12,
+   "roster": 5,
+   "entries": 10
   },
   {
    "step": "event",
    "id": "fs-united-cup-2026",
    "name": "United Cup ATP",
    "status": "current",
-   "matches": 2,
-   "roster": 0,
+   "matches": 6,
+   "roster": 2,
    "entries": 5
   }
  ],
